@@ -1,4 +1,4 @@
-# Spectre23-SLIIT
+# Spectre23-Robofest
  
 Robofest - SLIIT Robotics Challenge '23 School Category | Line Follower Robot
 
