@@ -1,6 +1,10 @@
 # Spectre: SLIIT Robofest 2023
 
+**2nd Runner-Up, SLIIT Robofest 2023, School Category**
+
 Firmware for an autonomous line-following robot built for the SLIIT Robotics Challenge 2023, School Category. The robot solves a line maze, picks up a cube, identifies its colour, and delivers it along the matching route.
+
+<img src="docs/robot.jpg" alt="The robot during assembly, showing its arm and Arduino Mega wiring" width="480">
 
 ## What the robot does
 
